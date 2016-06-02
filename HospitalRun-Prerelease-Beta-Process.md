@@ -14,17 +14,17 @@ The following should be initiated on or about June 6, 2016
 - [Beta application form](http://goo.gl/forms/J8NkOvxvEL8kRWI32) is sent to key partners with an invitation to forward to others
 - Beta email list subscription is launched on [hospitalrun.io/beta](http://hospitalrun.io/beta)
 - All beta email list subscribers are sent the [application form](http://goo.gl/forms/J8NkOvxvEL8kRWI32) and invited to apply
-- [HospitalRun Slack #general channel](https://hospitalrun.slack.com/messages/general/) receives an form for community members to apply to participate in the beta process
+- [HospitalRun Slack #general channel](https://hospitalrun.slack.com/messages/general/) receives an form for community members to [apply to participate in the beta process](http://goo.gl/forms/kCj7MLx2c4OB7Nca2)
 
 ## Beta application process
 The following should consist of a two-week process from the time a beta candidate submits an application.
 
-- Beta candidate applies to be a part of the beta
+- Beta candidate [applies](http://goo.gl/forms/J8NkOvxvEL8kRWI32) to be a part of the beta
 - Within 2 days, a beta candidate's application is routed to a pair of HospitalRun community members to review the application
 - Within 5 days from applying, a beta candidate is contacted by a pair of authorized HospitalRun community members to conduct a validation interview
 - HospitalRun community members confirm the details of a candidate's application questions by a phone or video chat interview
 - HospitalRun community members either recommend or reject a beta candidate
-- If accepted, a beta candidate is informed within 2 weeks of applying whether they will be a part of the beta
+- Within 2 weeks from originally applying, a beta candidate is informed whether they will be a part of the beta
 
 ## Beta launch
 - 
